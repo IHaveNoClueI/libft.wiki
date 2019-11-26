@@ -19,7 +19,7 @@ The following calls are equivalent:
 	bzero(s, n);
 	memset(s, 0, n);
 	
-Please refer to the [*memset*]( https://github.com/AugustinLopez/libft/wiki/memset )() page.
+Please refer to the [*memset*]( https://github.com/IHaveNoClueI/libft/wiki/memset )() page.
 
 # Further reading
 + [Erasing Sensitive Data - *explicit_bzero* ]( https://www.gnu.org/software/libc/manual/html_node/Erasing-Sensitive-Data.html ) : GNU Manual.

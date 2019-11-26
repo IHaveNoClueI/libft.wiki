@@ -47,7 +47,7 @@ if the object pointed to by *s1* is greater than, equal to, or less than the obj
 
 ### Improved implementation
 
-*For more information, please refer to the [Optimization Concepts]( https://github.com/AugustinLopez/libft/wiki/Optimization_Concepts ) page.*
+*For more information, please refer to the [Optimization Concepts]( https://github.com/IHaveNoClueI/libft/wiki/Optimization_Concepts ) page.*
 
 	#include <string.h>
 	#include <stdint.h>

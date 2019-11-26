@@ -1,6 +1,6 @@
 # Introduction
 
-From the [libft PDF subject]( https://github.com/AugustinLopez/libft/blob/master/rcs/libft.pdf ):
+From the [libft PDF subject]( https://github.com/IHaveNoClueI/libft/blob/master/rcs/libft.pdf ):
 
 | Name                  | ft_memalloc                                                                                                                     |
 |---------------------- | -----------------------------------------------------------------------------------------------------------------------	|
@@ -10,7 +10,7 @@ From the [libft PDF subject]( https://github.com/AugustinLopez/libft/blob/master
 | **Return value** 		| The allocated memory area.                                                                                                                       	|
 | **Libc Functions** 	| *malloc(3)*                                                                                                                  	|
 
-*Relevant wiki: [bzero]( https://github.com/AugustinLopez/libft/wiki/bzero ).*
+*Relevant wiki: [bzero]( https://github.com/IHaveNoClueI/libft/wiki/bzero ).*
 
 # Implementation
 

@@ -13,7 +13,7 @@ and then the *n* bytes from the temporary array are copied into the object point
 + The *memmove*() function shall return *s1*; no return value is reserved to indicate an error.
 + No errors are defined.
 
-*Relevant wiki: [memcpy]( https://github.com/AugustinLopez/libft/wiki/memcpy ).*
+*Relevant wiki: [memcpy]( https://github.com/IHaveNoClueI/libft/wiki/memcpy ).*
 
 # Implementation
 
@@ -45,7 +45,7 @@ and then the *n* bytes from the temporary array are copied into the object point
 
 ### Improved implementation
 
-*For more information, please refer to the [Optimization Concepts]( https://github.com/AugustinLopez/libft/wiki/Optimization_Concepts ) page.*
+*For more information, please refer to the [Optimization Concepts]( https://github.com/IHaveNoClueI/libft/wiki/Optimization_Concepts ) page.*
 
 	#include "libft.h"
 	#include <string.h>

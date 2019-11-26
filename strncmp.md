@@ -36,7 +36,7 @@ of the first pair of bytes (both interpreted as type **unsigned char**) that dif
 
 ### Improved implementation
 
-*For more information, please refer to the [Optimization Concepts]( https://github.com/AugustinLopez/libft/wiki/Optimization_Concepts ) page.*
+*For more information, please refer to the [Optimization Concepts]( https://github.com/IHaveNoClueI/libft/wiki/Optimization_Concepts ) page.*
 
 	# include <stdint.h>
 	# include <string.h>

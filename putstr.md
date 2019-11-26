@@ -1,6 +1,6 @@
 # Introduction
 
-The versions implemented in this libft is not the one from the [libft PDF subject]( https://github.com/AugustinLopez/libft/blob/master/rcs/libft.pdf ):
+The versions implemented in this libft is not the one from the [libft PDF subject]( https://github.com/IHaveNoClueI/libft/blob/master/rcs/libft.pdf ):
 
     #include "libft.h"
 

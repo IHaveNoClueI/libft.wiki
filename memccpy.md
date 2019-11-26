@@ -14,8 +14,8 @@ If copying takes place between objects that overlap, the behavior is undefined.
 in *s1*, or a null pointer if *c* was not found in the first *n* bytes of *s2*.
 + No errors are defined.
 
-*Relevant wiki: [memcpy]( https://github.com/AugustinLopez/libft/wiki/memcpy ),
-[memchr]( https://github.com/AugustinLopez/libft/wiki/memchr ).*
+*Relevant wiki: [memcpy]( https://github.com/IHaveNoClueI/libft/wiki/memcpy ),
+[memchr]( https://github.com/IHaveNoClueI/libft/wiki/memchr ).*
 
 # Implementation
 
@@ -47,7 +47,7 @@ in *s1*, or a null pointer if *c* was not found in the first *n* bytes of *s2*.
 
 ### Improved implementation
 
-*For more information, please refer to the [Optimization Concepts]( https://github.com/AugustinLopez/libft/wiki/Optimization_Concepts ) page.*
+*For more information, please refer to the [Optimization Concepts]( https://github.com/IHaveNoClueI/libft/wiki/Optimization_Concepts ) page.*
 
 	#include <string.h>
 	#include <stdint.h>
